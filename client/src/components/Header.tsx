@@ -34,7 +34,7 @@ export default function Header() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-black/80 backdrop-blur-xl border-b border-white/10" : "bg-transparent"
+        isScrolled ? "bg-background/80 backdrop-blur-xl border-b border-white/10" : "bg-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -46,7 +46,7 @@ export default function Header() {
               <button
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
-                className="text-gray-300 hover:text-white transition-colors text-sm font-medium"
+                className="text-foreground/85 hover:text-foreground transition-colors text-sm font-medium"
                 data-testid={`link-${link.id}`}
               >
                 {link.label}
@@ -65,7 +65,7 @@ export default function Header() {
             </Button>
             <Button
               onClick={() => scrollToSection("cta")}
-              className="bg-gradient-to-r from-primary to-accent hover:opacity-90 text-white shadow-lg shadow-primary/30"
+              className="bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg shadow-primary/30"
               data-testid="button-book-call"
             >
               Book a Call
@@ -73,7 +73,7 @@ export default function Header() {
           </div>
 
           <button
-            className="lg:hidden text-white"
+            className="lg:hidden text-foreground"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             data-testid="button-mobile-menu"
           >
@@ -83,13 +83,13 @@ export default function Header() {
       </div>
 
       {isMobileMenuOpen && (
-        <div className="lg:hidden bg-black/95 backdrop-blur-xl border-t border-white/10">
+        <div className="lg:hidden bg-background/95 backdrop-blur-xl border-t border-white/10">
           <nav className="flex flex-col px-6 py-4 gap-4">
             {navLinks.map((link) => (
               <button
                 key={link.id}
                 onClick={() => scrollToSection(link.id)}
-                className="text-gray-300 hover:text-white transition-colors text-left py-2"
+                className="text-foreground/85 hover:text-foreground transition-colors text-left py-2"
                 data-testid={`link-mobile-${link.id}`}
               >
                 {link.label}
@@ -106,7 +106,7 @@ export default function Header() {
               </Button>
               <Button
                 onClick={() => scrollToSection("cta")}
-                className="bg-gradient-to-r from-primary to-accent hover:opacity-90 text-white w-full"
+                className="bg-accent hover:bg-accent/90 text-accent-foreground w-full"
                 data-testid="button-mobile-call"
               >
                 Book a Call

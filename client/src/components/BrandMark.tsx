@@ -4,34 +4,18 @@ interface BrandMarkProps {
 
 export default function BrandMark({ className = "" }: BrandMarkProps) {
   return (
-    <div className={`flex items-center gap-3 ${className}`} aria-label="ZELWICK">
+    <div className={`flex min-w-[120px] items-center gap-2 ${className}`}>
       <svg
-        viewBox="0 0 40 40"
-        width="40"
+        viewBox="0 0 56 40"
+        width="56"
         height="40"
-        role="img"
-        aria-label="ZELWICK brand mark"
-        className="h-10 w-10 shrink-0"
+        aria-hidden="true"
+        className="h-9 w-[50px] shrink-0"
       >
-        <title>ZELWICK</title>
-        <rect width="40" height="40" rx="10" fill="#0A0A0A" />
-        <path
-          d="M10 11h20L12 29h18"
-          fill="none"
-          stroke="#7C3AED"
-          strokeWidth="5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <path
-          d="M12 29h7"
-          fill="none"
-          stroke="#EC4899"
-          strokeWidth="5"
-          strokeLinecap="round"
-        />
+        <path d="M10 4H39L37 12L17 29H34L32 36H2L4 28L24 12H8Z" fill="#F8FAF7" />
+        <path d="M42 11.5a1.5 1.5 0 0 1 2.4-1.2l10 7.5a1.5 1.5 0 0 1 0 2.4l-10 7.5a1.5 1.5 0 0 1-2.4-1.2z" fill="#D4A017" />
       </svg>
-      <span className="text-xl font-bold tracking-wide text-white">ZELWICK</span>
+      <span className="font-heading text-xl font-bold italic tracking-tight text-foreground">Zelwick</span>
     </div>
   );
 }

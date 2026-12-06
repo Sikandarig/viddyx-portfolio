@@ -17,10 +17,10 @@ export default function CTA() {
     <section id="cta" className="py-20 px-6 lg:px-8 bg-gradient-to-b from-transparent via-primary/5 to-transparent">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-6xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-6xl font-bold text-foreground mb-4">
             Ready to scale? Let's talk!
           </h2>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
             Book a free consultation call and discover how we can transform your video content strategy
           </p>
         </div>
@@ -37,7 +37,7 @@ export default function CTA() {
           />
 
           <div className="mt-8 text-center">
-            <p className="text-gray-400 text-sm">
+            <p className="text-muted-foreground text-sm">
               Or email us directly at{" "}
               <a
                 href="mailto:contact@zelwick.com"

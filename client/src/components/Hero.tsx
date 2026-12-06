@@ -24,15 +24,15 @@ export default function Hero() {
       <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent/20 rounded-full blur-3xl" />
 
       <div className="relative max-w-7xl mx-auto text-center pt-32 pb-20">
-        <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-tight">
+        <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-foreground mb-6 leading-tight">
           Elevate Your Brand with{" "}
-          <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-mint to-accent bg-clip-text text-transparent">
             Stunning
           </span>{" "}
           Video Content
         </h1>
 
-        <p className="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-10">
+        <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-10">
           Professional video editing and content creation that drives engagement, builds trust, and scales your business to new heights.
         </p>
 
@@ -40,7 +40,7 @@ export default function Hero() {
           <Button
             size="lg"
             onClick={() => scrollToSection("cta")}
-            className="bg-gradient-to-r from-primary to-accent hover:opacity-90 text-white shadow-lg shadow-primary/40 px-8 py-6 text-lg"
+            className="bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg shadow-primary/40 px-8 py-6 text-lg"
             data-testid="button-hero-book"
           >
             Book a Call
@@ -58,7 +58,7 @@ export default function Hero() {
         </div>
 
         <div className="space-y-6">
-          <p className="text-sm text-gray-500 uppercase tracking-wider font-medium">
+          <p className="font-handwritten text-2xl font-bold text-mint">
             Trusted by
           </p>
           <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
@@ -68,7 +68,7 @@ export default function Hero() {
                 className="w-32 h-16 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center group hover:bg-white/10 transition-all hover-elevate"
                 data-testid={`logo-${index}`}
               >
-                <span className="text-gray-500 text-sm font-medium group-hover:text-gray-400">
+                <span className="text-muted-foreground text-sm font-medium">
                   {logo}
                 </span>
               </div>

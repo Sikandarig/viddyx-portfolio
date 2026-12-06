@@ -39,10 +39,10 @@ export default function Testimonials() {
     <section className="py-20 px-6 lg:px-8 bg-gradient-to-b from-transparent to-primary/5">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Hear it directly from our clients
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-muted-foreground text-lg">
             Real stories from brands we've helped scale
           </p>
         </div>
@@ -59,12 +59,12 @@ export default function Testimonials() {
                 <Play className="w-16 h-16 text-white/80 group-hover:scale-110 transition-transform relative z-10" />
               </div>
               <div className="p-6 space-y-4">
-                <p className="text-gray-300 italic leading-relaxed">
+                <p className="text-foreground/85 italic leading-relaxed">
                   "{testimonial.quote}"
                 </p>
                 <div className="border-t border-white/10 pt-4">
-                  <p className="text-white font-semibold">{testimonial.name}</p>
-                  <p className="text-gray-500 text-sm">{testimonial.role}</p>
+                  <p className="text-foreground font-semibold">{testimonial.name}</p>
+                  <p className="text-muted-foreground text-sm">{testimonial.role}</p>
                 </div>
               </div>
             </Card>

@@ -75,6 +75,7 @@ export default {
           foreground: "hsl(var(--sidebar-accent-foreground) / <alpha-value>)",
           border: "var(--sidebar-accent-border)"
         },
+        mint: "#6EE7B7",
         status: {
           online: "rgb(34 197 94)",
           away: "rgb(245 158 11)",
@@ -83,9 +84,10 @@ export default {
         },
       },
       fontFamily: {
-        heading: ["Satoshi", "Plus Jakarta Sans", "sans-serif"],
-        body: ["Inter", "Plus Jakarta Sans", "sans-serif"],
-        sans: ["Inter", "Plus Jakarta Sans", "sans-serif"],
+        heading: ["Poppins", "Inter", "sans-serif"],
+        handwritten: ["Caveat", "cursive"],
+        body: ["Inter", "ui-sans-serif", "sans-serif"],
+        sans: ["Inter", "ui-sans-serif", "sans-serif"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
       },

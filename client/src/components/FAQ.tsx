@@ -33,10 +33,10 @@ export default function FAQ() {
     <section id="faq" className="py-20 px-6 lg:px-8">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Frequently Asked Questions
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-muted-foreground text-lg">
             Everything you need to know about working with us
           </p>
         </div>
@@ -49,10 +49,10 @@ export default function FAQ() {
               className="bg-white/5 border border-white/10 rounded-lg px-6 data-[state=open]:border-primary/50"
               data-testid={`faq-${index}`}
             >
-              <AccordionTrigger className="text-white hover:text-primary text-left">
+              <AccordionTrigger className="text-foreground hover:text-primary text-left">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-gray-400 leading-relaxed">
+              <AccordionContent className="text-muted-foreground leading-relaxed">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>

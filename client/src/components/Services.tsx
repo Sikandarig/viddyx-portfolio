@@ -45,17 +45,17 @@ export default function Services() {
     <section id="services" className="py-20 px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             How can we help you?
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-muted-foreground text-lg">
             Comprehensive video solutions tailored to your needs
           </p>
         </div>
 
         <div className="space-y-20">
           <div>
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-8">
+            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
               YouTube Videos
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -69,8 +69,8 @@ export default function Services() {
                     <Play className="w-12 h-12 text-white/80 group-hover:scale-110 transition-transform" />
                   </div>
                   <div className="p-4">
-                    <p className="text-white font-medium mb-1">{video.title}</p>
-                    <p className="text-gray-500 text-sm">{video.views}</p>
+                    <p className="text-foreground font-medium mb-1">{video.title}</p>
+                    <p className="text-muted-foreground text-sm">{video.views}</p>
                   </div>
                 </Card>
               ))}
@@ -78,7 +78,7 @@ export default function Services() {
           </div>
 
           <div>
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-8">
+            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
               Short Form Videos
             </h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
@@ -92,8 +92,8 @@ export default function Services() {
                     <Video className="w-10 h-10 text-white/80 group-hover:scale-110 transition-transform" />
                   </div>
                   <div className="p-3">
-                    <p className="text-white font-medium text-sm mb-1">{video.title}</p>
-                    <p className="text-gray-500 text-xs">{video.type}</p>
+                    <p className="text-foreground font-medium text-sm mb-1">{video.title}</p>
+                    <p className="text-muted-foreground text-xs">{video.type}</p>
                   </div>
                 </Card>
               ))}
@@ -101,7 +101,7 @@ export default function Services() {
           </div>
 
           <div>
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-8">
+            <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
               Additional Services
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -114,12 +114,12 @@ export default function Services() {
                     data-testid={`service-${index}`}
                   >
                     <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center mb-4">
-                      <Icon className="w-6 h-6 text-white" />
+                      <Icon className="w-6 h-6 text-primary-foreground" />
                     </div>
-                    <h4 className="text-white font-semibold text-lg mb-2">
+                    <h4 className="text-foreground font-semibold text-lg mb-2">
                       {service.title}
                     </h4>
-                    <p className="text-gray-400 text-sm leading-relaxed">
+                    <p className="text-muted-foreground text-sm leading-relaxed">
                       {service.description}
                     </p>
                   </Card>

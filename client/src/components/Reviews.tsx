@@ -52,10 +52,10 @@ export default function Reviews() {
     <section className="py-20 px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Client Reviews
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-muted-foreground text-lg">
             Trusted by businesses worldwide
           </p>
         </div>
@@ -70,13 +70,13 @@ export default function Reviews() {
               <div className="flex items-center gap-4 mb-4">
                 <Avatar className="w-12 h-12 border border-primary/30">
                   <AvatarImage src="" alt={review.name} />
-                  <AvatarFallback className="bg-gradient-to-br from-primary to-accent text-white font-semibold">
+                  <AvatarFallback className="bg-gradient-to-br from-primary to-accent text-primary-foreground font-semibold">
                     {review.initials}
                   </AvatarFallback>
                 </Avatar>
                 <div>
-                  <p className="text-white font-semibold">{review.name}</p>
-                  <p className="text-gray-500 text-sm">{review.company}</p>
+                  <p className="text-foreground font-semibold">{review.name}</p>
+                  <p className="text-muted-foreground text-sm">{review.company}</p>
                 </div>
               </div>
 
@@ -86,7 +86,7 @@ export default function Reviews() {
                 ))}
               </div>
 
-              <p className="text-gray-300 leading-relaxed">"{review.quote}"</p>
+              <p className="text-foreground/85 leading-relaxed">"{review.quote}"</p>
             </Card>
           ))}
         </div>
